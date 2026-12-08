@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trillionaire 3D</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="hud">
+    <div class="brand"><span>TRILLIONAIRE</span><small>3D MONEY HUNT</small></div>
+    <div class="balance">
+      <small>BALANCE</small>
+      <strong id="balance">£0</strong>
+    </div>
+  </div>
+
+  <div id="progress"><div id="progressFill"></div></div>
+
+  <div id="crosshair"></div>
+
+  <div id="menu" class="panel">
+    <h1>TRILLIONAIRE</h1>
+    <p>Collect money to reach <b>£1 trillion</b></p>
+    <button id="play">ENTER THE ARENA</button>
+    <div class="controls">WASD / Arrow keys — Move &nbsp;&nbsp; Mouse — Look &nbsp;&nbsp; Collect coins — Walk through them</div>
+  </div>
+
+  <div id="win" class="panel hidden">
+    <h1>£1 TRILLION!</h1>
+    <p>You became a trillionaire.</p>
+    <button id="again">PLAY AGAIN</button>
+  </div>
+
+  <script type="module" src="game.js"></script>
+</body>
+</html>
